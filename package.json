@@ -1,0 +1,17 @@
+{
+  "name": "abdu-ride-admin-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trusted Firebase Admin SDK backend service for Abdu Ride driverApproved custom claims and atomic walletBalance mutations.",
+  "main": "src/adminService.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "approve-driver": "node src/cli.js set-driver-approved",
+    "adjust-wallet": "node src/cli.js adjust-wallet",
+    "settle-trip": "node src/cli.js settle-trip"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0"
+  }
+}
